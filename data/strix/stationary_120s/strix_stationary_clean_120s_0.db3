@@ -1,0 +1,33 @@
+
+% Gyroscope Allan Deviation Plot
+
+T = gyro_allan;
+
+figure;
+hold on;
+
+axes_names = unique(string(T.axis));
+
+for k = 1:length(axes_names)
+
+    idx = string(T.axis) == axes_names(k);
+
+    tau = T.tau_seconds(idx);
+    adev = T.allan_deviation(idx);
+
+    valid = isfinite(tau) & isfinite(adev) & tau > 0 & adev > 0;
+
+    loglog(tau(valid), adev(valid), '-o', ...
+        'LineWidth', 1.5, ...
+        'MarkerSize', 4, ...
+        'DisplayName', axes_names(k));
+end
+
+set(gca, 'XScale', 'log', 'YScale', 'log');
+
+xlabel('Averaging Time \tau (seconds)');
+ylabel('Allan Deviation (rad/s)');
+title('Gyroscope Allan Deviation');
+legend('Location', 'best');
+grid on;
+hold off;

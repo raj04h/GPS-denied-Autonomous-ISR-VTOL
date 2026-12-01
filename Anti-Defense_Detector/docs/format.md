@@ -27,3 +27,11 @@ Concise final engineering state and significance.
 
 ## Next Step
 What should be done next?
+
+
+source /opt/ros/humble/setup.bash
+source ~/Autonomous-ISR-VTOL/ros_WS/install/setup.bash
+
+ros2 launch sensor_node sensor_management.launch.py
+
+ros2 param dump /camera/camera
