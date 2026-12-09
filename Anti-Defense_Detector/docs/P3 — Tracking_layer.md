@@ -1,14 +1,4 @@
-# P2 — Visual Tracking Layer
-
-## Development Documentation
-
-**Project:** GPS-Denied Autonomous ISR Drone System  
-**Document:** `tracking_layer.md`  
-**Phase:** P2 — Visual Object Tracking  
-**Status:** Development documentation  
-**Scope note:** This document records the tracking layer's intended architecture and development process. It does not certify that every listed feature is implemented or tested.
-
----
+# P3 — Visual Tracking Layer
 
 ## 1. Purpose
 

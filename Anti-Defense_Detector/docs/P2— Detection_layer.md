@@ -1,12 +1,4 @@
-# P1 — Detection Layer
-## Development Documentation
-
-**Project:** GPS-Denied Autonomous ISR Drone System  
-**Document:** `perception_layer.md`  
-**Phase:** P1 — Perception / Object Detection  
-**Status:** Development documentation
-
----
+# P2 — Object Detection Layer
 
 ## 1. Purpose
 
