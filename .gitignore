@@ -97,3 +97,6 @@ credentials.json
 /results/tested_img/
 /results/tested_video/
 
+
+# Retain small IMU research recordings
+!/datasets/imu_validation/**/*.db3
