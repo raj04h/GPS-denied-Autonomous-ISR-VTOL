@@ -39,7 +39,6 @@ venv/
 /archive/
 /Anti-Defense_Detector/
 /sot/
-/ros_ws/src/uspv_node/
 /.github/
 
 # Sensitive configuration
