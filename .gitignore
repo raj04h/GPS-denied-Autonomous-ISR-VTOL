@@ -93,5 +93,3 @@ credentials.json
 
 # Retain small IMU research recordings
 !/datasets/imu_validation/**/*.db3
-
-/ros_ws/src/sllidar_ros2/
