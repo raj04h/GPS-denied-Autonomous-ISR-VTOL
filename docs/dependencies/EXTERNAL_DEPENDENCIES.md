@@ -14,3 +14,7 @@
 - Local path: third_party/rplidar_sdk
 - Commit: 99478e5fb90de3b4a6db0080acadc373f8b36869
 - Status: Clean working tree.
+
+## Local LiDAR configuration patch
+
+The local launch-file changes are preserved in `patches/sllidar_c1_launch.patch`.

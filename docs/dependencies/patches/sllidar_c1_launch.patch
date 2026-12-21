@@ -1,0 +1,13 @@
+diff --git a/launch/sllidar_c1_launch.py b/launch/sllidar_c1_launch.py
+index 90b01af..34b88b4 100644
+--- a/launch/sllidar_c1_launch.py
++++ b/launch/sllidar_c1_launch.py
+@@ -12,7 +12,7 @@ from launch_ros.actions import Node
+ 
+ def generate_launch_description():
+     channel_type =  LaunchConfiguration('channel_type', default='serial')
+-    serial_port = LaunchConfiguration('serial_port', default='/dev/ttyUSB0')
++    serial_port = LaunchConfiguration('serial_port', default='/dev/serial/by-id/usb-Silicon_Labs_CP2102N_USB_to_UART_Bridge_Controller_f609da89cd73ef11b2a1d18c8fcc3fa0-if00-port0')
+     serial_baudrate = LaunchConfiguration('serial_baudrate', default='460800')
+     frame_id = LaunchConfiguration('frame_id', default='laser')
+     inverted = LaunchConfiguration('inverted', default='false')
