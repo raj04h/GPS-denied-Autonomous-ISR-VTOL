@@ -1,0 +1,20 @@
+{
+  "capture_start_wall_time": "2026-10-26T19:26:47.377072+05:30",
+  "capture_duration_requested_s": 60,
+  "capture_start_monotonic_ns": 2874295804480,
+  "capture_end_monotonic_ns": 2934480555744,
+  "capture_elapsed_s": 60.184751,
+  "host_clock": "time.monotonic_ns",
+  "camera_timestamp_note": "ROS header timestamps are preserved as reported; clock domain and exposure semantics are not assumed.",
+  "host_timestamp_note": "Camera timestamps are taken at ROS callback entry; IMU timestamps are taken after RAW_IMU is returned by pymavlink.",
+  "rgb_topic": "/camera/camera/color/image_raw",
+  "depth_topic": "/camera/camera/depth/image_rect_raw",
+  "imu_device": "/dev/serial/by-id/usb-ArduPilot_Zerodrag_Strix_R0.1_310032001551343131393036-if00",
+  "imu_baud": 115200,
+  "requested_raw_imu_rate_hz": 50,
+  "rgb_samples": 806,
+  "depth_samples": 792,
+  "imu_raw_imu_samples": 3001,
+  "imu_error": null,
+  "synchronization_claim": "Concurrent arrival-time logging only; this does not prove hardware exposure synchronization or clock offset/drift."
+}

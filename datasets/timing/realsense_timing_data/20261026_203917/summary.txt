@@ -1,0 +1,21 @@
+REALSENSE D455 TIMING CHARACTERIZATION
+======================================
+Status: CAPTURE_REVIEWED_NO_CRITICAL_GAPS
+Elapsed: 60.026948 seconds
+Requested rate: 30 Hz
+
+RGB STREAM
+Samples: 1761
+Observed rate: 29.32 Hz
+Status: CAPTURE_REVIEWED_NO_CRITICAL_GAPS
+sensor_timestamp: monotonic=True, mean_interval_ms=34.087, max_interval_ms=200.086, gaps_over_100ms=8, gaps_over_500ms=0
+host_arrival_timestamp: monotonic=True, mean_interval_ms=34.087, max_interval_ms=197.528, gaps_over_100ms=6, gaps_over_500ms=0
+
+DEPTH STREAM
+Samples: 1762
+Observed rate: 29.337 Hz
+Status: CAPTURE_REVIEWED_NO_CRITICAL_GAPS
+sensor_timestamp: monotonic=True, mean_interval_ms=34.068, max_interval_ms=166.741, gaps_over_100ms=9, gaps_over_500ms=0
+host_arrival_timestamp: monotonic=True, mean_interval_ms=34.068, max_interval_ms=167.022, gaps_over_100ms=8, gaps_over_500ms=0
+
+Header and host-arrival timestamps are separate measurements; this report does not prove clock synchronization.

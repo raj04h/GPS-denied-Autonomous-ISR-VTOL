@@ -1,0 +1,6 @@
+STRIX TIMING CHARACTERIZATION
+Status: REVIEW_REQUIRED
+Samples: 3107
+Elapsed: 60.015506 seconds
+Observed rate: 51.753 Hz
+Details: timing_report.json

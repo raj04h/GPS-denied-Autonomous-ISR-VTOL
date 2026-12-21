@@ -1,0 +1,78 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "elapsed_s": 60.048917,
+  "requested_rate_hz": 30,
+  "topics": {
+    "rgb": "/camera/camera/color/image_raw",
+    "depth": "/camera/camera/depth/image_rect_raw"
+  },
+  "streams": {
+    "rgb": {
+      "status": "REVIEW_REQUIRED",
+      "sample_count": 831,
+      "observed_message_rate_hz": 13.822,
+      "sensor_timestamp": {
+        "positive_interval_count": 830,
+        "mean_interval_ms": 72.267,
+        "median_interval_ms": 66.721,
+        "min_positive_interval_ms": 66.714,
+        "max_interval_ms": 533.761,
+        "interval_stddev_ms": 30.13,
+        "jitter_from_requested_period_ms": 38.934,
+        "intervals_over_100ms": 40,
+        "intervals_over_500ms": 1,
+        "monotonic": true,
+        "nonpositive_intervals": 0,
+        "first_to_last_span_s": 59.981926
+      },
+      "host_arrival_timestamp": {
+        "positive_interval_count": 830,
+        "mean_interval_ms": 72.268,
+        "median_interval_ms": 66.73,
+        "min_positive_interval_ms": 63.166,
+        "max_interval_ms": 533.404,
+        "interval_stddev_ms": 30.123,
+        "jitter_from_requested_period_ms": 38.934,
+        "intervals_over_100ms": 40,
+        "intervals_over_500ms": 1,
+        "monotonic": true,
+        "nonpositive_intervals": 0,
+        "first_to_last_span_s": 59.982031
+      }
+    },
+    "depth": {
+      "status": "CAPTURE_REVIEWED_NO_CRITICAL_GAPS",
+      "sample_count": 871,
+      "observed_message_rate_hz": 14.488,
+      "sensor_timestamp": {
+        "positive_interval_count": 870,
+        "mean_interval_ms": 68.945,
+        "median_interval_ms": 66.721,
+        "min_positive_interval_ms": 66.714,
+        "max_interval_ms": 266.877,
+        "interval_stddev_ms": 13.196,
+        "jitter_from_requested_period_ms": 35.611,
+        "intervals_over_100ms": 27,
+        "intervals_over_500ms": 0,
+        "monotonic": true,
+        "nonpositive_intervals": 0,
+        "first_to_last_span_s": 59.981922
+      },
+      "host_arrival_timestamp": {
+        "positive_interval_count": 870,
+        "mean_interval_ms": 68.945,
+        "median_interval_ms": 66.711,
+        "min_positive_interval_ms": 62.724,
+        "max_interval_ms": 267.239,
+        "interval_stddev_ms": 13.181,
+        "jitter_from_requested_period_ms": 35.611,
+        "intervals_over_100ms": 27,
+        "intervals_over_500ms": 0,
+        "monotonic": true,
+        "nonpositive_intervals": 0,
+        "first_to_last_span_s": 59.981727
+      }
+    }
+  },
+  "note": "ROS header timestamps and Jetson host-arrival timestamps are recorded separately. This report does not establish clock synchronization or exact sensor exposure time."
+}

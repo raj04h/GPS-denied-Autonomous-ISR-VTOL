@@ -1,0 +1,1022 @@
+{
+  "created_at": "2026-10-26T22:00:37",
+  "purpose": "Timing characterization and synchronization readiness",
+  "strix": {
+    "source_file": "/home/hraj/strix_timing_data/20261026_211803/raw_measurements.csv",
+    "sensor_timestamp": {
+      "sample_count": 3109,
+      "span_s": 4873.817527,
+      "requested_rate_hz": 50,
+      "status": "REVIEW_REQUIRED",
+      "gap_limit_ms": 100.0,
+      "total_interval_count": 3108,
+      "valid_interval_count": 3101,
+      "anomaly_count": 7,
+      "anomalies": [
+        {
+          "previous_sample_index": 4,
+          "current_sample_index": 5,
+          "interval_ms": 100.011,
+          "reason": "LONG_INTERVAL"
+        },
+        {
+          "previous_sample_index": 5,
+          "current_sample_index": 6,
+          "interval_ms": 100.021,
+          "reason": "LONG_INTERVAL"
+        },
+        {
+          "previous_sample_index": 6,
+          "current_sample_index": 7,
+          "interval_ms": 100.019,
+          "reason": "LONG_INTERVAL"
+        },
+        {
+          "previous_sample_index": 8,
+          "current_sample_index": 9,
+          "interval_ms": 100.041,
+          "reason": "LONG_INTERVAL"
+        },
+        {
+          "previous_sample_index": 10,
+          "current_sample_index": 11,
+          "interval_ms": 100.012,
+          "reason": "LONG_INTERVAL"
+        },
+        {
+          "previous_sample_index": 12,
+          "current_sample_index": 13,
+          "interval_ms": 100.211,
+          "reason": "LONG_INTERVAL"
+        },
+        {
+          "previous_sample_index": 13,
+          "current_sample_index": 14,
+          "interval_ms": 4810717.405,
+          "reason": "LONG_INTERVAL"
+        }
+      ],
+      "nonpositive_intervals": 0,
+      "monotonic": true,
+      "intervals_over_100ms": 7,
+      "intervals_over_500ms": 1,
+      "observed_rate_hz": 50.008,
+      "valid_interval_rate_hz": 49.616,
+      "mean_interval_ms": 20.155,
+      "median_interval_ms": 19.997,
+      "min_positive_interval_ms": 19.458,
+      "max_valid_interval_ms": 99.998,
+      "interval_stddev_ms": 3.519,
+      "max_interval_ms": 4810717.405
+    },
+    "host_arrival_timestamp": {
+      "sample_count": 3109,
+      "span_s": 60.018601,
+      "requested_rate_hz": 50,
+      "status": "OK",
+      "gap_limit_ms": 100.0,
+      "total_interval_count": 3108,
+      "valid_interval_count": 3108,
+      "anomaly_count": 0,
+      "anomalies": [],
+      "nonpositive_intervals": 0,
+      "monotonic": true,
+      "intervals_over_100ms": 0,
+      "intervals_over_500ms": 0,
+      "observed_rate_hz": 50.0,
+      "valid_interval_rate_hz": 51.784,
+      "mean_interval_ms": 19.311,
+      "median_interval_ms": 20.0,
+      "min_positive_interval_ms": 0.08,
+      "max_valid_interval_ms": 21.899,
+      "interval_stddev_ms": 3.742,
+      "max_interval_ms": 21.899
+    }
+  },
+  "realsense": {
+    "source_file": "/home/hraj/strix_timing_data/realsense/20261026_211906/raw_measurements.csv",
+    "streams": {
+      "rgb": {
+        "sensor_timestamp": {
+          "sample_count": 831,
+          "span_s": 59.981926,
+          "requested_rate_hz": 30,
+          "status": "REVIEW_REQUIRED",
+          "gap_limit_ms": 100.0,
+          "total_interval_count": 830,
+          "valid_interval_count": 790,
+          "anomaly_count": 40,
+          "anomalies": [
+            {
+              "previous_sample_index": 26,
+              "current_sample_index": 27,
+              "interval_ms": 133.439,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 28,
+              "current_sample_index": 29,
+              "interval_ms": 133.44,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 37,
+              "current_sample_index": 38,
+              "interval_ms": 133.448,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 56,
+              "current_sample_index": 57,
+              "interval_ms": 266.876,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 80,
+              "current_sample_index": 81,
+              "interval_ms": 133.447,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 88,
+              "current_sample_index": 89,
+              "interval_ms": 266.885,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 96,
+              "current_sample_index": 97,
+              "interval_ms": 133.443,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 98,
+              "current_sample_index": 99,
+              "interval_ms": 133.441,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 102,
+              "current_sample_index": 103,
+              "interval_ms": 200.161,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 103,
+              "current_sample_index": 104,
+              "interval_ms": 133.441,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 111,
+              "current_sample_index": 112,
+              "interval_ms": 200.156,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 115,
+              "current_sample_index": 116,
+              "interval_ms": 133.436,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 124,
+              "current_sample_index": 125,
+              "interval_ms": 266.88,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 134,
+              "current_sample_index": 135,
+              "interval_ms": 133.434,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 140,
+              "current_sample_index": 141,
+              "interval_ms": 266.862,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 141,
+              "current_sample_index": 142,
+              "interval_ms": 133.431,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 165,
+              "current_sample_index": 166,
+              "interval_ms": 333.63,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 178,
+              "current_sample_index": 179,
+              "interval_ms": 133.447,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 182,
+              "current_sample_index": 183,
+              "interval_ms": 200.16,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 201,
+              "current_sample_index": 202,
+              "interval_ms": 133.439,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 202,
+              "current_sample_index": 203,
+              "interval_ms": 133.439,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 205,
+              "current_sample_index": 206,
+              "interval_ms": 133.439,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 419,
+              "current_sample_index": 420,
+              "interval_ms": 133.437,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 430,
+              "current_sample_index": 431,
+              "interval_ms": 133.437,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 498,
+              "current_sample_index": 499,
+              "interval_ms": 133.437,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 683,
+              "current_sample_index": 684,
+              "interval_ms": 200.162,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 684,
+              "current_sample_index": 685,
+              "interval_ms": 133.434,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 685,
+              "current_sample_index": 686,
+              "interval_ms": 133.435,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 686,
+              "current_sample_index": 687,
+              "interval_ms": 200.15,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 696,
+              "current_sample_index": 697,
+              "interval_ms": 266.89,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 699,
+              "current_sample_index": 700,
+              "interval_ms": 200.168,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 700,
+              "current_sample_index": 701,
+              "interval_ms": 133.447,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 711,
+              "current_sample_index": 712,
+              "interval_ms": 133.438,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 715,
+              "current_sample_index": 716,
+              "interval_ms": 133.438,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 718,
+              "current_sample_index": 719,
+              "interval_ms": 533.761,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 719,
+              "current_sample_index": 720,
+              "interval_ms": 200.16,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 765,
+              "current_sample_index": 766,
+              "interval_ms": 133.444,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 767,
+              "current_sample_index": 768,
+              "interval_ms": 266.892,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 781,
+              "current_sample_index": 782,
+              "interval_ms": 200.167,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 782,
+              "current_sample_index": 783,
+              "interval_ms": 133.444,
+              "reason": "LONG_INTERVAL"
+            }
+          ],
+          "nonpositive_intervals": 0,
+          "monotonic": true,
+          "intervals_over_100ms": 40,
+          "intervals_over_500ms": 1,
+          "observed_rate_hz": 14.988,
+          "valid_interval_rate_hz": 14.988,
+          "mean_interval_ms": 66.721,
+          "median_interval_ms": 66.721,
+          "min_positive_interval_ms": 66.714,
+          "max_valid_interval_ms": 66.727,
+          "interval_stddev_ms": 0.003,
+          "max_interval_ms": 533.761
+        },
+        "host_arrival_timestamp": {
+          "sample_count": 831,
+          "span_s": 59.982031,
+          "requested_rate_hz": 30,
+          "status": "REVIEW_REQUIRED",
+          "gap_limit_ms": 100.0,
+          "total_interval_count": 830,
+          "valid_interval_count": 790,
+          "anomaly_count": 40,
+          "anomalies": [
+            {
+              "previous_sample_index": 26,
+              "current_sample_index": 27,
+              "interval_ms": 133.183,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 28,
+              "current_sample_index": 29,
+              "interval_ms": 133.887,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 37,
+              "current_sample_index": 38,
+              "interval_ms": 133.743,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 56,
+              "current_sample_index": 57,
+              "interval_ms": 267.069,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 80,
+              "current_sample_index": 81,
+              "interval_ms": 133.338,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 88,
+              "current_sample_index": 89,
+              "interval_ms": 267.011,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 96,
+              "current_sample_index": 97,
+              "interval_ms": 133.347,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 98,
+              "current_sample_index": 99,
+              "interval_ms": 133.366,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 102,
+              "current_sample_index": 103,
+              "interval_ms": 199.99,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 103,
+              "current_sample_index": 104,
+              "interval_ms": 133.358,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 111,
+              "current_sample_index": 112,
+              "interval_ms": 200.25,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 115,
+              "current_sample_index": 116,
+              "interval_ms": 133.387,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 124,
+              "current_sample_index": 125,
+              "interval_ms": 267.027,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 134,
+              "current_sample_index": 135,
+              "interval_ms": 133.371,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 140,
+              "current_sample_index": 141,
+              "interval_ms": 266.83,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 141,
+              "current_sample_index": 142,
+              "interval_ms": 133.364,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 165,
+              "current_sample_index": 166,
+              "interval_ms": 333.619,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 178,
+              "current_sample_index": 179,
+              "interval_ms": 133.508,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 182,
+              "current_sample_index": 183,
+              "interval_ms": 199.946,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 201,
+              "current_sample_index": 202,
+              "interval_ms": 133.54,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 202,
+              "current_sample_index": 203,
+              "interval_ms": 133.339,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 205,
+              "current_sample_index": 206,
+              "interval_ms": 133.166,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 419,
+              "current_sample_index": 420,
+              "interval_ms": 133.309,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 430,
+              "current_sample_index": 431,
+              "interval_ms": 133.191,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 498,
+              "current_sample_index": 499,
+              "interval_ms": 133.71,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 683,
+              "current_sample_index": 684,
+              "interval_ms": 200.011,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 684,
+              "current_sample_index": 685,
+              "interval_ms": 133.103,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 685,
+              "current_sample_index": 686,
+              "interval_ms": 133.52,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 686,
+              "current_sample_index": 687,
+              "interval_ms": 200.235,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 696,
+              "current_sample_index": 697,
+              "interval_ms": 266.752,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 699,
+              "current_sample_index": 700,
+              "interval_ms": 200.213,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 700,
+              "current_sample_index": 701,
+              "interval_ms": 133.536,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 711,
+              "current_sample_index": 712,
+              "interval_ms": 133.513,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 715,
+              "current_sample_index": 716,
+              "interval_ms": 133.242,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 718,
+              "current_sample_index": 719,
+              "interval_ms": 533.404,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 719,
+              "current_sample_index": 720,
+              "interval_ms": 199.685,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 765,
+              "current_sample_index": 766,
+              "interval_ms": 133.327,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 767,
+              "current_sample_index": 768,
+              "interval_ms": 266.88,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 781,
+              "current_sample_index": 782,
+              "interval_ms": 200.248,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 782,
+              "current_sample_index": 783,
+              "interval_ms": 133.536,
+              "reason": "LONG_INTERVAL"
+            }
+          ],
+          "nonpositive_intervals": 0,
+          "monotonic": true,
+          "intervals_over_100ms": 40,
+          "intervals_over_500ms": 1,
+          "observed_rate_hz": 14.989,
+          "valid_interval_rate_hz": 14.987,
+          "mean_interval_ms": 66.723,
+          "median_interval_ms": 66.716,
+          "min_positive_interval_ms": 63.166,
+          "max_valid_interval_ms": 70.234,
+          "interval_stddev_ms": 0.398,
+          "max_interval_ms": 533.404
+        }
+      },
+      "depth": {
+        "sensor_timestamp": {
+          "sample_count": 871,
+          "span_s": 59.981922,
+          "requested_rate_hz": 30,
+          "status": "REVIEW_REQUIRED",
+          "gap_limit_ms": 100.0,
+          "total_interval_count": 870,
+          "valid_interval_count": 843,
+          "anomaly_count": 27,
+          "anomalies": [
+            {
+              "previous_sample_index": 23,
+              "current_sample_index": 24,
+              "interval_ms": 133.439,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 29,
+              "current_sample_index": 30,
+              "interval_ms": 133.44,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 38,
+              "current_sample_index": 39,
+              "interval_ms": 133.447,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 54,
+              "current_sample_index": 55,
+              "interval_ms": 133.438,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 56,
+              "current_sample_index": 57,
+              "interval_ms": 266.877,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 80,
+              "current_sample_index": 81,
+              "interval_ms": 133.446,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 89,
+              "current_sample_index": 90,
+              "interval_ms": 133.442,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 109,
+              "current_sample_index": 110,
+              "interval_ms": 133.44,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 123,
+              "current_sample_index": 124,
+              "interval_ms": 133.437,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 133,
+              "current_sample_index": 134,
+              "interval_ms": 133.44,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 152,
+              "current_sample_index": 153,
+              "interval_ms": 133.432,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 169,
+              "current_sample_index": 170,
+              "interval_ms": 133.451,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 180,
+              "current_sample_index": 181,
+              "interval_ms": 133.452,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 220,
+              "current_sample_index": 221,
+              "interval_ms": 133.44,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 292,
+              "current_sample_index": 293,
+              "interval_ms": 133.449,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 451,
+              "current_sample_index": 452,
+              "interval_ms": 133.438,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 514,
+              "current_sample_index": 515,
+              "interval_ms": 133.438,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 518,
+              "current_sample_index": 519,
+              "interval_ms": 133.437,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 641,
+              "current_sample_index": 642,
+              "interval_ms": 133.442,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 701,
+              "current_sample_index": 702,
+              "interval_ms": 133.441,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 702,
+              "current_sample_index": 703,
+              "interval_ms": 133.442,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 704,
+              "current_sample_index": 705,
+              "interval_ms": 133.434,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 706,
+              "current_sample_index": 707,
+              "interval_ms": 133.434,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 716,
+              "current_sample_index": 717,
+              "interval_ms": 133.445,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 742,
+              "current_sample_index": 743,
+              "interval_ms": 133.438,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 804,
+              "current_sample_index": 805,
+              "interval_ms": 133.445,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 820,
+              "current_sample_index": 821,
+              "interval_ms": 133.444,
+              "reason": "LONG_INTERVAL"
+            }
+          ],
+          "nonpositive_intervals": 0,
+          "monotonic": true,
+          "intervals_over_100ms": 27,
+          "intervals_over_500ms": 0,
+          "observed_rate_hz": 14.988,
+          "valid_interval_rate_hz": 14.988,
+          "mean_interval_ms": 66.721,
+          "median_interval_ms": 66.721,
+          "min_positive_interval_ms": 66.714,
+          "max_valid_interval_ms": 66.728,
+          "interval_stddev_ms": 0.003,
+          "max_interval_ms": 266.877
+        },
+        "host_arrival_timestamp": {
+          "sample_count": 871,
+          "span_s": 59.981727,
+          "requested_rate_hz": 30,
+          "status": "REVIEW_REQUIRED",
+          "gap_limit_ms": 100.0,
+          "total_interval_count": 870,
+          "valid_interval_count": 843,
+          "anomaly_count": 27,
+          "anomalies": [
+            {
+              "previous_sample_index": 23,
+              "current_sample_index": 24,
+              "interval_ms": 133.882,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 29,
+              "current_sample_index": 30,
+              "interval_ms": 133.961,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 38,
+              "current_sample_index": 39,
+              "interval_ms": 133.92,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 54,
+              "current_sample_index": 55,
+              "interval_ms": 133.804,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 56,
+              "current_sample_index": 57,
+              "interval_ms": 267.239,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 80,
+              "current_sample_index": 81,
+              "interval_ms": 133.327,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 89,
+              "current_sample_index": 90,
+              "interval_ms": 133.636,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 109,
+              "current_sample_index": 110,
+              "interval_ms": 133.423,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 123,
+              "current_sample_index": 124,
+              "interval_ms": 133.413,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 133,
+              "current_sample_index": 134,
+              "interval_ms": 133.782,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 152,
+              "current_sample_index": 153,
+              "interval_ms": 133.464,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 169,
+              "current_sample_index": 170,
+              "interval_ms": 133.77,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 180,
+              "current_sample_index": 181,
+              "interval_ms": 133.491,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 220,
+              "current_sample_index": 221,
+              "interval_ms": 133.775,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 292,
+              "current_sample_index": 293,
+              "interval_ms": 133.39,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 451,
+              "current_sample_index": 452,
+              "interval_ms": 133.281,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 514,
+              "current_sample_index": 515,
+              "interval_ms": 133.603,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 518,
+              "current_sample_index": 519,
+              "interval_ms": 133.831,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 641,
+              "current_sample_index": 642,
+              "interval_ms": 133.197,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 701,
+              "current_sample_index": 702,
+              "interval_ms": 130.223,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 702,
+              "current_sample_index": 703,
+              "interval_ms": 136.94,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 704,
+              "current_sample_index": 705,
+              "interval_ms": 133.254,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 706,
+              "current_sample_index": 707,
+              "interval_ms": 130.186,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 716,
+              "current_sample_index": 717,
+              "interval_ms": 130.188,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 742,
+              "current_sample_index": 743,
+              "interval_ms": 133.331,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 804,
+              "current_sample_index": 805,
+              "interval_ms": 130.573,
+              "reason": "LONG_INTERVAL"
+            },
+            {
+              "previous_sample_index": 820,
+              "current_sample_index": 821,
+              "interval_ms": 130.265,
+              "reason": "LONG_INTERVAL"
+            }
+          ],
+          "nonpositive_intervals": 0,
+          "monotonic": true,
+          "intervals_over_100ms": 27,
+          "intervals_over_500ms": 0,
+          "observed_rate_hz": 14.993,
+          "valid_interval_rate_hz": 14.985,
+          "mean_interval_ms": 66.731,
+          "median_interval_ms": 66.698,
+          "min_positive_interval_ms": 62.724,
+          "max_valid_interval_ms": 70.587,
+          "interval_stddev_ms": 0.915,
+          "max_interval_ms": 267.239
+        }
+      }
+    },
+    "rgb_depth_timestamp_comparison": {
+      "method": "one-to-one timestamp pairing within half a nominal RGB frame period",
+      "pair_tolerance_ms": 16.667,
+      "rgb_count": 831,
+      "depth_count": 871,
+      "paired_count": 821,
+      "unmatched_rgb_count": 10,
+      "unmatched_depth_count": 50,
+      "median_signed_offset_ms": 0.0659,
+      "median_absolute_offset_ms": 0.0659,
+      "p95_absolute_offset_ms": 0.0662,
+      "note": "Timestamp pairing is diagnostic, not proof of matching exposure time. Verify timestamp domains and frame metadata before treating these offsets as synchronization accuracy."
+    }
+  },
+  "cross_sensor_sync": {
+    "status": "NOT_ESTIMATED_FROM_SEPARATE_CAPTURE_SESSIONS",
+    "reason": "The uploaded Strix and RealSense logs are independent captures. Per-stream rates and host arrival intervals can be characterized, but these logs do not establish simultaneous IMU-camera timing, sensor clock offset, or drift. Capture both streams concurrently with a shared timing reference or validated clock mapping."
+  }
+}
