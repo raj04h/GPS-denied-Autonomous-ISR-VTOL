@@ -59,9 +59,7 @@ Thumbs.db
 # ==========================================
 *.pt
 *.pth
-*.onnx
 *.engine
-*.tflite
 *.safetensors
 
 # ==========================================
@@ -83,17 +81,12 @@ credentials.json
 # External Git repositories
 # Versions and local patches in docs/dependencies
 # ==========================================
-/ros_ws/src/sllidar_ros2/
 /third_party/rplidar_sdk/
 
 # ==========================================
 # Local-only publication exclusions
 # ==========================================
-/tools/detection_Layer/
-/tools/tracking_layer/
-/tools/sot/
-/docs/architecture/P2*Detection_layer.md
-/docs/architecture/P3*Tracking_layer.md
+
 /results/tested_img/
 /results/tested_video/
 
