@@ -1,55 +1,94 @@
-# ROS generated files
+# ==========================================
+# ROS 2 and Colcon generated files
+# ==========================================
 build/
 install/
 log/
 logs/
 
-# Python generated files
+# ==========================================
+# Python generated files and environments
+# ==========================================
 __pycache__/
 *.pyc
 *.pyo
 *.egg-info/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .venv/
 venv/
 
-# IDE and temporary files
+# ==========================================
+# IDE settings and temporary files
+# ==========================================
 .vscode/
 .history/
 *.swp
+*.swo
 *.tmp
 *.bak
+*~
+.DS_Store
+Thumbs.db
 
-# Raw datasets and recordings
+# ==========================================
+# Raw ROS bags and database sidecar files
+# ==========================================
 *.db3
 *.db3-wal
 *.db3-shm
+*.db3-journal
 *.mcap
 *.bag
+*.bag.active
 
-# Large binary files
+# ==========================================
+# Binary recordings and compressed archives
+# ==========================================
+*.mp4
+*.avi
+*.mov
+*.mkv
 *.zip
 *.tar.gz
-*.mp4
+*.tgz
+
+# ==========================================
+# Model weights and inference artifacts
+# ==========================================
 *.pt
+*.pth
 *.onnx
 *.engine
+*.tflite
+*.safetensors
 
-# Local archives and unreviewed modules
-/archive/
-/Anti-Defense_Detector/
-/sot/
-/.github/
-
-# Sensitive configuration
+# ==========================================
+# Sensitive and machine-local configuration
+# ==========================================
 .env
 .env.*
+!.env.example
 *.pem
 *.key
 credentials.json
 
+# ==========================================
+# Generated GitHub tooling
+# ==========================================
+/.github/modernize/.runtime/
 
-# Historical modules retained locally
+# ==========================================
+# External Git repositories
+# Versions and local patches in docs/dependencies
+# ==========================================
+/ros_ws/src/sllidar_ros2/
+/third_party/rplidar_sdk/
+
+# ==========================================
+# Local-only publication exclusions
+# ==========================================
 /tools/detection_Layer/
 /tools/tracking_layer/
 /tools/sot/
@@ -58,6 +97,3 @@ credentials.json
 /results/tested_img/
 /results/tested_video/
 
-# External repositories
-/ros_ws/src/sllidar_ros2/
-/third_party/rplidar_sdk/
