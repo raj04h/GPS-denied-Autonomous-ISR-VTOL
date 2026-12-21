@@ -1,0 +1,39 @@
+SM-C.3 STRIX IMU ANALYSIS
+========================
+
+sample_count: 6880
+duration: 137.75805854797363
+mean_dt: 0.020025884365165524
+median_dt: 0.020002126693725586
+std_dt: 0.0010925694749212521
+min_dt: 0.0002474784851074219
+max_dt: 0.04096865653991699
+sample_rate: 49.9946838309792
+rms_jitter: 0.0010927483494297932
+max_relative_deviation: 1.0482150306931284
+intervals_below_10ms: 8
+intervals_above_30ms: 8
+uniformity_warning: True
+
+GYROSCOPE STATISTICS
+  axis      mean  std_sample       median  minimum  maximum      rms
+gyro_x -0.000191    0.003065 0.000000e+00   -0.031    0.028 0.003070
+gyro_y -0.000406    0.010155 0.000000e+00   -0.068    0.055 0.010162
+gyro_z  0.000402    0.001301 7.347881e-19   -0.017    0.080 0.001362
+
+ACCELEROMETER STATISTICS
+   axis      mean  std_sample    median   minimum   maximum      rms
+accel_x -1.057718    0.007045 -1.059118 -1.088538 -1.010085 1.057742
+accel_y -1.120247    0.004871 -1.117958 -1.157185 -1.068925 1.120258
+accel_z -9.734547    0.019193 -9.738003 -9.845877 -9.551677 9.734566
+
+GYROSCOPE SCREENING FLAGS
+axis
+X    117
+Y     65
+Z     11
+
+ALLAN DEVIATION STATUS
+PROVISIONAL: Timestamp irregularity exceeds the configured threshold.
+
+Calibration parameters have not been changed.

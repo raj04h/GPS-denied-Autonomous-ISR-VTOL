@@ -1,0 +1,57 @@
+SM-C.3.8.5 — ACCELEROMETER DATASET ANALYSIS
+=================================================================
+
+Dataset directory: /mnt/nvme0n1p6/HRaj_WS/Autonomous-ISR-VTOL/SM-C3_NEW_ACCEL_DATA
+Topic: /uas1/mavros/imu/data_raw
+Message type: sensor_msgs/msg/Imu
+
+DATASET INVENTORY
+-----------------------------------------------------------------
+Recordings processed: 18
+Expected recordings: 18
+Total messages: 37662
+Valid acceleration samples: 37662
+Invalid acceleration samples: 0
+
+POSITION SUMMARY
+-----------------------------------------------------------------
+P0: repeats=3, samples=5793
+  Mean acceleration [m/s²]: X=0.066179, Y=-0.421618, Z=9.770977
+  Between-repeat standard deviation [m/s²]: X=0.000276, Y=0.000084, Z=0.002038
+  Mean magnitude [m/s²]: 9.780295
+P1: repeats=3, samples=5765
+  Mean acceleration [m/s²]: X=0.544086, Y=-0.532876, Z=-9.829248
+  Between-repeat standard deviation [m/s²]: X=0.003514, Y=0.001378, Z=0.001711
+  Mean magnitude [m/s²]: 9.858713
+P2: repeats=3, samples=6919
+  Mean acceleration [m/s²]: X=9.816368, Y=-0.224717, Z=0.350601
+  Between-repeat standard deviation [m/s²]: X=0.000123, Y=0.000114, Z=0.000377
+  Mean magnitude [m/s²]: 9.825199
+P3: repeats=3, samples=5895
+  Mean acceleration [m/s²]: X=-9.716692, Y=-0.674864, Z=0.265323
+  Between-repeat standard deviation [m/s²]: X=0.000165, Y=0.000929, Z=0.006839
+  Mean magnitude [m/s²]: 9.743717
+P4: repeats=3, samples=7212
+  Mean acceleration [m/s²]: X=0.483803, Y=-10.154280, Z=-0.503259
+  Between-repeat standard deviation [m/s²]: X=0.004324, Y=0.007228, Z=0.136776
+  Mean magnitude [m/s²]: 10.179229
+P5: repeats=3, samples=6078
+  Mean acceleration [m/s²]: X=0.183455, Y=9.414014, Z=-0.309031
+  Between-repeat standard deviation [m/s²]: X=0.001181, Y=0.000193, Z=0.000885
+  Mean magnitude [m/s²]: 9.420874
+
+QUALITY NOTES
+-----------------------------------------------------------------
+- Original pose labels have been preserved.
+- No samples have been interpolated or resampled.
+- Invalid acceleration samples are excluded from statistics.
+- Bag timestamps and message header timestamps are assessed separately.
+- Timestamp gaps are flagged relative to each recording's median interval.
+- Between-repeat standard deviation describes repeatability of recording means.
+
+CALIBRATION STATUS
+-----------------------------------------------------------------
+This analysis does not estimate or accept calibration parameters.
+Bias, scale-factor and cross-axis model fitting are separate steps.
+Physical orientation labels must be independently supported.
+No FCU parameters have been modified.

@@ -1,0 +1,15 @@
+# TEMPORARY BENCH CONFIGURATION
+# Identity transforms are placeholders, NOT calibrated extrinsics.
+
+sensor_frames:
+  parent_frame: bench_link
+
+  camera:
+    child_frame: camera_link
+    translation: {x: 0.0, y: 0.0, z: 0.0}
+    rotation: {roll: 0.0, pitch: 0.0, yaw: 0.0}
+
+  lidar:
+    child_frame: laser
+    translation: {x: 0.0, y: 0.0, z: 0.0}
+    rotation: {roll: 0.0, pitch: 0.0, yaw: 0.0}
