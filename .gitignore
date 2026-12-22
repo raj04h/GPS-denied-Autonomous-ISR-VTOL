@@ -87,7 +87,7 @@ credentials.json
 # Local-only publication exclusions
 # ==========================================
 
-/results/tested_img/
+
 /results/tested_video/
 
 
